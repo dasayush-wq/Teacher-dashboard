@@ -1,0 +1,1 @@
+Deploy to Streamlit Cloud: Upload to GitHub → connect on https://streamlit.io/cloud → pick app.py
